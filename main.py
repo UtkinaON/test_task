@@ -1,6 +1,6 @@
 import psycopg2
 import json
-
+import new
 
 # cоздание таблиц
 def create_tables():
@@ -102,6 +102,7 @@ def count_word_in_file(target_word):
 
 
 if __name__ == '__main__':
+    new.new()
     create_tables()  # cоздание таблиц
     import_books('book_desc.json')  # импорт книг
 
